@@ -101,7 +101,7 @@ def Finalize(gameNum):
     else:
         Error(f"Invalid game number: {gameNum}")
         return False
-    targetFolderPath = os.path.join(rootDir, "romfs", targetFolderName)
+    targetFolderPath = os.path.join(rootDir, targetFolderName, "romfs")
 
     k2Languages = ["English", "French", "German", "Italian", "Japanese", "Spanish"]
 
@@ -596,7 +596,7 @@ def Finalize(gameNum):
 
     print(f"Mirroring Kotor {gameNum} Switch ROM folder structure")
 
-    if MirrorFolders(targetFolderName, f"K{gameNum}SwitchFolders.txt"):
+    if MirrorFolders(targetFolderPath, f"K{gameNum}SwitchFolders.txt"):
         Success("Mirrored Switch ROM folder structure")
     else:
         Error("Switch ROM folder structure mirroring failed")
@@ -724,7 +724,18 @@ def Finalize(gameNum):
         shutil.move(os.path.join(tempSavesDir, i), os.path.join(targetFolderPath, "saves", i))
     rmrf(tempSavesDir)
 
-    Success(f"Finalized folder created at {targetFolderPath}")
+    cont = 0
+    for dirpath, dirnames, filenames in os.walk(targetFolderPath, topdown=False):
+        print(f"\rCleaning up finalized folder: {cont}", end='')
+        if dirpath == targetFolderPath:
+            continue
+        if not os.listdir(dirpath):
+            os.rmdir(dirpath)
+            cont += 1
+
+    print("")
+
+    Success(f"Finalized folder created at {os.path.join(rootDir, targetFolderName)}")
 
     # Check if there are any files left in the init folder, and if not, delete the init folder
 
@@ -738,5 +749,7 @@ def Finalize(gameNum):
     if deleteAfter:
         print("Clearing initialized folder (A backup still exists)")
         rmrf(initFolder)
+
+
 
     return True
