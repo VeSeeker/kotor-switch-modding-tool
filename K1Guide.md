@@ -2,7 +2,7 @@
 #### By VeSeeker
 
 ## 1 Introduction
-#### Warning: This is an experimental build. Like, more experimental than the other two builds. I'll update as I test it
+#### You don't have to read this, but you may have questions if you don't
 
 This guide is based on the neocities [KOTOR 1 Full Build for PC](https://kotor.neocities.org/modding/mod_builds/k1/full). I have gotten the vast majority of the mods in that build working on the Switch. You will need a modded Switch [running custom firmware](https://switch.hacks.guide/), or an emulator.
 
@@ -976,7 +976,7 @@ I'm testing installing the it here. It's kind of random, but FTD said to install
 
 So going off of what FTD says, I'm installing the main mod, and then installing these compatches in this order: K1CP Comp Patch, JC's K2 Robes Comp Patch, Animated Neon Cantina Signs
 
-You'll need to convert the `.mp3` to `.wav`. Use any online converter.
+You'll need to convert the `.mp3` files to `.wav`. Use any online converter.
 
 ---
 ### 3.132 Dark Sacrifice
@@ -1437,7 +1437,7 @@ If you aren't comfortable with downloading C3-FD, a list of all the files you wi
 - **Author:** ajdrenter
 - **Download:** [Mod](https://deadlystream.com/files/file/1815-pretty-good-icons-for-kotor/)
 - **Method:** Loose-file\
-**Installation instructions:** I recommend using the .tpc file option. For THIS MOD ONLY, do not overwrite when prompted!
+**Installation instructions:** I recommend using the tpc file option. For THIS MOD ONLY, do not overwrite when prompted!
 
 ---
 ### 3.195 Robe Icons for JC's Cloaked Robes
@@ -1570,7 +1570,7 @@ On the Switch, animated textures aren't, well, animated. Some are never animated
 
 #### 5.5.1 Missing .txi
 
-The first is simply that the modded animated textures come as .tga files without .txis. I’m guessing on the PC version, the original animated textures are in .tga and have a .txi in the basegame files, so modders didn’t need to include the .txi and it still works. We need the .txi files though because we have to convert them to .tpc. I fixed this by getting the .tpc from the dumped Switch game files and providing the .txi files in patches.
+The first is simply that the modded animated textures come as .tga files without .txis. I’m guessing on the PC version, the original animated textures are in .tga and have a .txi in the basegame files, so modders didn’t need to include the .txi and it still works. We need the .txi files though because we have to convert them to `.tpc`. I fixed this by getting the `.tpc` from the dumped Switch game files and providing the .txi files in patches.
 
 #### 5.5.2 Mipmap 0 Animation
 

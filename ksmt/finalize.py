@@ -8,13 +8,13 @@ from .imageresize import downscale, resize, extent_center, crop, save
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 cycleTextures = {
-    "PLC_Kiosk1.tga": "00d627a12e94a68b58d8eb182b2b03645e145df04a463937a1f77c8ead67fcef",
-    "PLC_CompPnl.tga": "d32d6cea0a440a78b5424b361ecde427b33753e723b98d5e1f92ba3b0e36fde7",
-    "PLC_CompPnl_b.tga": "d32d6cea0a440a78b5424b361ecde427b33753e723b98d5e1f92ba3b0e36fde7",
-    "PLC_Desk1.tga": "e8953d8d1e9d44c3141c69679517c04cd6295ddccfe8595191682bade7a1e8ff",
-    "PLC_Sign.tga": "f010020e59eefd2cb1229b9e00545ca2b63b26944e065c24680b613c1342debd",
-    "PLC_RepTab.tga": "8a4daabeb84ee39b723a6a0c16abcf8965823ca4ca8bc206f5f1646bf700538c",
-    "PLC_RepTab2.tga": "f6b4bf29917d9d38add969b4e95fb539a317f0adc3bd80f4df59427017517a3f",
+    "PLC_Kiosk1": "00d627a12e94a68b58d8eb182b2b03645e145df04a463937a1f77c8ead67fcef",
+    "PLC_CompPnl": "d32d6cea0a440a78b5424b361ecde427b33753e723b98d5e1f92ba3b0e36fde7",
+    "PLC_CompPnl_b": "d32d6cea0a440a78b5424b361ecde427b33753e723b98d5e1f92ba3b0e36fde7",
+    "PLC_Desk1": "e8953d8d1e9d44c3141c69679517c04cd6295ddccfe8595191682bade7a1e8ff",
+    "PLC_Sign": "f010020e59eefd2cb1229b9e00545ca2b63b26944e065c24680b613c1342debd",
+    "PLC_RepTab": "8a4daabeb84ee39b723a6a0c16abcf8965823ca4ca8bc206f5f1646bf700538c",
+    "PLC_RepTab2": "f6b4bf29917d9d38add969b4e95fb539a317f0adc3bd80f4df59427017517a3f",
     "vurt": "31e9b9a69d30799c7c0b082d8b186099cd29da44955efe4b119f789a71605a6c"
 }
 jcBlasterTextures = [
@@ -305,7 +305,7 @@ def Finalize(gameNum):
                 cycles[root].append("txi")
                 continue
             shasha = file_sha256(os.path.join(overrideDir, i))
-            if shasha == cycleTextures[i] or shasha == cycleTextures["vurt"]:
+            if shasha == cycleTextures[root] or shasha == cycleTextures["vurt"]:
                 cycles[root].append("tga")
         elif i in jcBlasterTextures:
             jcBlast.append(i)
@@ -372,7 +372,14 @@ def Finalize(gameNum):
 
             tgaName = f"{key}.tga"
             pth = os.path.join(overrideDir, tgaName)
-            save(crop(pth, nx, ny), pth)
+            size = ReadTgaSize(pth)
+            if size == None:
+                Error(f"Couldn't read size of {key}")
+                continue
+            w, h = size
+            cropx = int(w / nx)
+            cropy = int(h / ny)
+            save(crop(pth, cropx, cropy), pth)
             if tgaName in fourKTga:
                 fourKTga.remove(tgaName)
 
