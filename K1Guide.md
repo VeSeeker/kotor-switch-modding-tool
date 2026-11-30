@@ -775,7 +775,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** olegkuz1997
 - **Download:** [Mod](https://deadlystream.com/files/file/2581-revamped-fx/)
 - **Method:** Loose-file\
-**Installation instructions:** I recommend against any of the included optional files.
+**Installation instructions:** Extract into override but **do not overwrite**.
 
 ---
 ### 3.103 Terminal Texture
@@ -1359,6 +1359,8 @@ You'll need to convert the `.mp3` files to `.wav`. Use any online converter.
 
 If you are on a Mac or other device that cannot run .bat files, you can also try downloading the [3C-FD tool](https://github.com/J0-o/3C-FD-Patcher) to identify the duplicates. If you do this, make sure you open the .sh file and change the game install location to your K1romfs folder.
 
+**Afterwards, delete the `tpc-backup` folder in `K1romfs`
+
 If you aren't comfortable with downloading C3-FD, a list of all the files you will need to manually delete can be found [here](/modding/mod_builds/k1/delete). MAKE SURE THIS SCRIPT RUNS PROPERLY! On some operating systems, overzealous antivirus setups, or filepaths with particular characters in them it may fail. If the file outputs "Finished, Press any key to continue" but does not list any files it deleted, it is not working, and if it does not work it will crash your game. You can try to resolve this by moving your Override folder to a different location (I recommend a subfolder in your Documents or Downloads directories), putting the .bat file there and running it through that directory, but if that doesn't work you will need to manually go through and delete the duplicates from the link above. For Linux/Mac: Download the script from the linked GitHub page. For Mac, it can be run with the "zsh" command. The script does assume you're using the default installation path for the Steam version; if you aren't, you just need to change the GAMEDIR variable at the top of the script to point to your game folder (NOT your override folder) before you run it. You may have to run the script twice, if a given TPC file has BOTH a matching TGA file and a matching DDS file.
 
 ---
@@ -1498,13 +1500,15 @@ If you aren't comfortable with downloading C3-FD, a list of all the files you wi
 
 ### 4.1 Finishing Up
 
+Delete `PLC_Kiosk3.mdl` and `.mdx`. I'm not sure which mod is add this model yet, but it causes a crash when you exit the apartment on Taris.
+
 Extract [this archive](https://www.mediafire.com/file/jbr045erbz4qwsq/K1Build_Missing_Txis.zip/file) into your override. It contains miscellaneous `.txi` files that the PC version has.
 
 Run `ksmt finalize 1`. Below are the prompts it will give you. Basically you say yes to everything:
 
 `Convert X files to .tpc using tga2tpc-py? Y`\
 `Downscale all 4K modded textures? Y`\
-`Extra downscales? Y`\
+`Extra downscales? Y`
 
 This should leave you with the folder `kotor-switch-modding-tool/0100854015868000`. Connect your Switch (or sd card) to your computer and navigate to `atmosphere/contents`. If there is already a `0100854015868000` folder, delete it, and then move the finalized `0100854015868000` from the modding tool. The file structure should be: `atmophere/contents/0100854015868000/`.
 

@@ -48,12 +48,26 @@ tslBadIcons = {
 # Don't put extension, put them all in lowercase
 K1extraDownscaleTextures = [
     "jc_ithoriancz01",
+    "lsi_flr05",
+    "lsi_flr04",
+    "lsi_flr03",
+    "lsi_floor01",
+    "lsi_wall14",
+    "lsi_wall13",
+    "lsi_wall11",
+    "lsi_wall09",
+    "lsi_wall07",
+    "lsi_wall05",
+    "lsi_wall04",
+    "lsi_wall01",
+    "lts_lobwal08",
     "lts_lotrim01",
     "lts_lotrim02",
     "lts_lotrim04",
     "lts_lotrim09",
     "lts_lotrim10",
     "lts_loflr05",
+    "lts_ywall01",
     "lta_flalpha",
     "lta_flr01a",
     "lta_flr01",
@@ -71,9 +85,9 @@ K1extraDownscaleTextures = [
     "lyv_wall09",
     "lun_grss02",
     "lun_wll01",
-    "lun_wll02"
+    "lun_wll02",
 ]
-K2extraDownscaleTxtures = [
+K2extraDownscaleTextures = [
     "per_cl01",
     "per_gr02",
     "per_wl01",
@@ -97,7 +111,7 @@ def Finalize(gameNum):
         extraDownscaleTextures = K1extraDownscaleTextures
     elif gameNum == "2":
         targetFolderName = K2TitleID
-        extraDownscaleTextures = K2extraDownscaleTxtures
+        extraDownscaleTextures = K2extraDownscaleTextures
     else:
         Error(f"Invalid game number: {gameNum}")
         return False
@@ -247,13 +261,19 @@ def Finalize(gameNum):
     fourKTga = []
     if downS:
         tga4K = 50000000
-        tpc4K = 21000000
+        tpc4K = 11000000
         for i in os.listdir(overrideDir):
             root, extension = os.path.splitext(i)
             size = os.path.getsize(os.path.join(overrideDir, i))
             if extension.lower() == ".tpc":
                 if size > tpc4K:
-                    fourKTpc.append(i)
+                    imgSize = ReadTpcSize(os.path.join(overrideDir, i))
+                    if imgSize is None:
+                        Warning(f"Couldn't read the size of {i}, skipping")
+                        continue
+                    width, height = imgSize
+                    if (width >= 4096) and (height >= 4096):
+                        fourKTpc.append(i)
             elif extension.lower() == ".tga":
                 if size > tga4K:
                     imgSize = ReadTgaSize(os.path.join(overrideDir, i))
@@ -646,6 +666,7 @@ def Finalize(gameNum):
     newLocalized = []
     basicFile = []
     saves = []
+    extraTxi = []
     tempSavesDir = os.path.join(rootDir, "tempSaves")
     os.makedirs(tempSavesDir, exist_ok=True)
 
@@ -659,9 +680,14 @@ def Finalize(gameNum):
         lowRelPath = relPath.lower()
         for i in filenames:
             if lowRelPath == "override":
-                _, ext = os.path.splitext(i)
+                fil, ext = os.path.splitext(i)
                 if ext.lower() in textureExt:
+                    if ext.lower() == ".txi":
+                        if (not os.path.isfile(os.path.join(root, f"{fil}.tga"))) and (not os.path.isfile(os.path.join(root, f"{fil}.dds"))):
+                            extraTxi.append(os.path.join(root, i))
+                            continue
                     newTextures.append(os.path.join(root, i))
+
                 elif ext.lower() == ".2da":
                     new2da.append(os.path.join(root, i))
                 else:
@@ -677,6 +703,11 @@ def Finalize(gameNum):
             else:
                 basicFile.append(os.path.join(root, i))
     targetOverride = os.path.join(targetFolderPath, "override")
+
+    if len(extraTxi) > 0:
+        print(f"Removing {len(extraTxi)} unused .txi files")
+    for i in extraTxi:
+        os.remove(i)
 
     if gameNum == "1":
         texPath = os.path.join(targetOverride, "Textures")
