@@ -8,19 +8,18 @@ This guide is based on the neocities [KOTOR 1 Full Build for PC](https://kotor.n
 
 Beyond the need for a modded Switch, there are a few things that make modding Kotor on the Switch more difficult. One thing is that the Switch version shipped with a lot of `.tpc` texures in it's override folder. Any modded `.tga` or `.dds` file will not override those files unless we convert them to `.tpc`. My [modding tool](https://github.com/VeSeeker/kotor-switch-modding-tool) handles this.
 
-On the topic of textures, many of the mods we will install use 4k textures. Although quite the visual improvement, they end up causing [5.1 Out of VRAM](#51-out-of-vram). The solution to this that I use is to downscale all the 4k textures by 50%. You could probably min-max this by only downscaling half of them or something, but I don't feel like it would be worth it. My modding tool also takes care of downscaling textures. If you are worried about the quality loss, don't be. The 2k textures are still a massive improvement over the originals. Some modules get extremely close to the VRAM limit, so follow this guide closely.
+On the topic of textures, many of the mods we will install use 4k textures. Although quite the visual improvement, they end up causing [5.1 Out of VRAM](#51-out-of-vram). The solution to this that I use is to downscale all the 4k textures by 50%. You could probably min-max this by only downscaling half of them or something, but I don't feel like it would be worth it. My modding tool also takes care of this. If you are worried about the quality loss, don't be. The 2k textures are still a massive improvement over the originals. Some modules get extremely close to the VRAM limit, so follow this guide closely.
 
 ## 2 Setup
 #### You really do need to read this part
 
 You should download the latest release of my [modding tool](https://github.com/VeSeeker/kotor-switch-modding-tool).
 
-Some mods need files from the base game in order to successfully install. You can do this through the Switch with [nxdumptool](https://github.com/DarkMatterCore/nxdumptool), or through an emulator (which I think is easier).
+Some mods need files from the base game in order to successfully install. You can do this through the Switch with [nxdumptool](https://github.com/DarkMatterCore/nxdumptool), or through an emulator (which I think is easier). **You don't need to dump any files in the current version of the build.**
 
-I will annotate mod names based on their installation process as compared to the neocities guide:
+I will annotate any mod that I don't have working like so:
 
-Normal installation
-~~Mod not working on the Switch~~
+~~Mod name~~
 
 I made a few '[patches](https://www.mediafire.com/folder/40ihkqn3tezon/Patches)' to make mods work on the Switch. What these actually are for the most part is just `.txi` files from the base game that aren't included in the mod files.
 
@@ -69,7 +68,7 @@ Simply change 'LookupGameFolder' from 1 to 0 in the patcher `.ini`. It is normal
 - **Author:** jonathan7, patch by A Future Pilot
 - **Download:** [Mod](http://deadlystream.com/files/file/349-character-start-up-change/) [Patch](https://mega.nz/file/sRw1GBIK#J8znLBwR6t7ZvZnpQbsUBYcUNfPCWA7wYNW3qU6gZSg)
 - **Method:** TSLPatcher, Loose-file\
-**Installation instructions:** Run TSLPatcher first, then copy the loose files into override.
+**Installation instructions:** Run TSLPatcher first, then copy the loose files from the patch into override.
 
 ---
 ### 3.5 Thematic KOTOR Companions
@@ -265,7 +264,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** Emperor Turnip
 - **Download:** [Mod](https://deadlystream.com/files/file/1190-emperor-turnips-hd-gizka/)
 - **Method:** Loose-file\
-**Installation instructions:** The file has the wrong readme; move all the files in the Creatures folder, except for the readme and Gizka.jpg (any .jpg/.png files are always previews and can be deleted), to the override.
+**Installation instructions:** Move all the files in the Creatures folder except for the readme and Gizka.jpg into override.
 
 ---
 ### 3.32 Gammorean Reskin Pack
@@ -297,7 +296,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** Etienne76
 - **Download:** [Mod](https://deadlystream.com/files/file/2514-hd-realistic-sand-people/) [Patch](https://mega.nz/file/1ApXxLgY#iAK97Ydx2xvH5ws7NevJGU3ZJQarhBwDAIFcH73O3W4)
 - **Method:** Loose-file\
-**Download instructions:** For this mod, download the `.tga` filetype version (not the `.tpc`).
+**Download instructions:** Download the `.tga` version.
 ---
 ### 3.37 Better Twi'lek Heads
 
@@ -348,7 +347,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** PoopaPoppaPalpatine
 - **Download:** [Mod](https://deadlystream.com/files/file/2787-cinemalak-hd-malak-retexture/)
 - **Method:** Loose-file\
-**Installation instructions:** The downloaded file is a loose .tga, not inside an archive. For this mod, just move the downloaded file (N_DarthMalak01.tga) to your override directly.
+**Installation instructions:** The downloaded file is a loose .tga, not inside an archive. For this mod, just move the downloaded file `N_DarthMalak01.tga` to your override directly.
 
 ---
 ### 3.44 Detran's Darth Revan
@@ -377,7 +376,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Download:** [Mod](https://deadlystream.com/files/file/1909-random-hd-ui-elements/) [Switch Patch](https://www.mediafire.com/file/yufzempfpbom5vr/Random_HD_UI_Elements_Switch_Patch.zip/file)
 - **Method:** Loose-file\
 **Download instructions:** Download just the random UI elements download, not the optional T3-M4 request.\
-**Installation instructions:** Install the Planet Icons from the main mod, and then move the Switch Patch into override
+**Installation instructions:** Install the Planet Icons from the main mod, and then move the files from the Switch Patch into override.
 
 ---
 ### 3.48 HD NPC Portraits
@@ -395,7 +394,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Download:** [Mod](https://deadlystream.com/files/file/2516-npc-clothing-m/)
 - **Method:** Loose-file\
 **Download instructions:** Ignore the txi.rar file.\
-**Installation instructions:** Delete n_commm07.tga and N_CommMD01.tga. Delete N_CommM08.tga, then make a copy of N_CommM0801 and paste it in the same directory. This should create a duplicate file; rename that duplicate file to "N_CommM08.tga" and then move all files to override.
+**Installation instructions:** Delete `n_commm07.tga` and `N_CommMD01.tga`. Delete `N_CommM08.tga`, then make a copy of `N_CommM0801` and paste it in the same directory. This should create a duplicate file; rename that duplicate file to `N_CommM08.tga` and then move all files to override.
 
 ---
 ### 3.50 ~~Juhani Appearance Overhaul & Patch~~
@@ -425,7 +424,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** JCarter426
 - **Download:** [Mod](https://deadlystream.com/files/file/1378-jcs-fashion-line-i-cloaked-jedi-robes-for-k1/)
 - **Method:** TSLPatcher\
-**Installation instructions:** When installing, use the screenshots provided to determine which robe style you would like to use. Aesthetically, I strongly recommend the Brown-Red-Blue Alternative.
+**Installation instructions:** When installing, use the screenshots provided to determine which robe style you would like to use. The neocities guide recommends the Brown-Red-Blue Alternative.
 
 ---
 ### 3.54 JC's Jedi Tailor
@@ -455,7 +454,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** Quanon
 - **Download:** [Mod](http://deadlystream.com/files/file/1001-quanons-hk-47-reskin/)
 - **Method:** Loose-file\
-**Installation instructions:** Delete PO_phk47.tga before moving the two other files to the override.
+**Installation instructions:** Delete `PO_phk47.tga` before moving the two other files to the override.
 
 ---
 ### 3.58 HD Sign Placeable
@@ -500,7 +499,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** Dark Hope, Switch Patch by VeSeeker
 - **Download:** [Mod](https://deadlystream.com/files/file/2430-stunbaton-hd/) [Switch Patch](https://www.mediafire.com/file/01zojm92663bs8x/HD_Stun_Batons_Switch_Patch.zip/file)
 - **Method:** Loose-file\
-**Download instructions:** Unless you want icons like those in the preview images (which I recommend against, as it will not match the vanilla aesthetic for most of the other equipment icons in the game), do not download the "stunbaton 2025" file; only download "Stun baton HD".\
+**Download instructions:** Unless you want icons like those in the preview images (which the neocities guide recommends against, as it will not match the vanilla aesthetic for most of the other equipment icons in the game), do not download the "stunbaton 2025" file; only download "Stun baton HD".\
 **Installation instructions:** Install the main mod, and then move the file from the Switch Patch into override
 
 ---
@@ -546,7 +545,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** Dark Hope
 - **Download:** [Mod](https://deadlystream.com/files/file/2471-kebla-yurt-hd/)
 - **Method:** Loose-file\
-**Installation instructions:** Delete N_CommF02.tga & .txi before moving to override.
+**Installation instructions:** Delete `N_CommF02.tga` & `.txi` before moving to override.
 
 ---
 ### 3.72 HD Deadeye Duncan
@@ -566,7 +565,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** Dark Hope
 - **Download:** [Mod](https://deadlystream.com/files/file/1894-astromech-droid-hd/)
 - **Method:** Loose-file\
-**Installation instructions:** Delete po_pt3m33.tga before moving the files to your override.
+**Installation instructions:** Delete `po_pt3m33.tga` before moving the files to your override.
 
 ---
 ### 3.75 HD Protocol Droids
@@ -587,7 +586,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Download:** [Mod](https://deadlystream.com/files/file/1133-hd-carth-onasi/)
 - **Method:** Loose-file\
 **Download instructions:** Download the file "Carth Onasi (new clothes).rar", unless you like the head & face changes the mod makes.\
-**Installation instructions:** Delete PO_pcarth3.tga before moving the other files to the override.
+**Installation instructions:** Delete `PO_pcarth3.tga` before moving the other files to the override.
 
 ---
 ### 3.78 HD Canderous Ordo & Patch
@@ -602,7 +601,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** Quanon
 - **Download:** [Mod](http://deadlystream.com/files/file/941-quanons-canderous-ordo-reskin/)
 - **Method:** Loose-file\
-**Installation instructions:** Move only P_CandH01.tga to your override.
+**Installation instructions:** Move only `P_CandH01.tga` to your override.
 
 ---
 ### 3.80 Jolee HD
@@ -617,7 +616,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Download:** [Mod](https://www.nexusmods.com/kotor/mods/1192)
 - **Method:** Loose-file\
 **Download instructions:** Download the default, not the iconic recolor.\
-**Installation instructions:** Move ONLY P_joleeh01.tga and P_joleeh01.txi to your override.
+**Installation instructions:** Move ONLY `P_joleeh01.tga` and `P_joleeh01.txi` to your override.
 
 ---
 ### 3.82 Zaalbar HD
@@ -625,8 +624,8 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** Dark Hope
 - **Download:** [Mod](https://deadlystream.com/files/file/2031-zaalbar-hd/)
 - **Method:** Loose-file\
-**Download instructions:** Personally recommend against the "ZaalbarHD (Vurt's KotOR Visual Resurgence)" version. It's a larger texture which I personally think looks worse.\
-**Installation instructions:** Delete po_pzaalbar3.tga before moving the files to your override.
+**Download instructions:** The neocities guide recommends against the "ZaalbarHD (Vurt's KotOR Visual Resurgence)" version.\
+**Installation instructions:** Delete `po_pzaalbar3.tga` before moving the files to your override.
 
 ---
 ### 3.83 Sith Uniform Reformation Revised
@@ -642,7 +641,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** /u/Tinman888
 - **Download:** [Mod](https://deadlystream.com/files/file/1929-stylized-portraits-by-tinman888/)
 - **Method:** Loose-file\
-**Installation instructions:** Strongly recommend the Lite version—the quality difference is not noticeable, but the filesize footprint of the large versions is huge and could contribute to load errors in multiple modules. Do not install the files from the "PC" folder unless you want your character's portrait appearance to be that of Revan.
+**Installation instructions:** Neocities strongly recommends the Lite version—the quality difference is not noticeable, but the filesize footprint of the large versions is huge and could contribute to load errors in multiple modules. Do not install the files from the "PC" folder unless you want your character's portrait appearance to be that of Revan.
 
 ---
 ### 3.85 Star Map Revamp & Switch Patch
@@ -671,7 +670,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** Vurt
 - **Download:** [Mod](https://www.gamefront.com/games/knights-of-the-old-republic/file/vurt-s-k1-hi-res-ebon-hawk-retexture)
 - **Method:** Loose-file\
-**Installation instructions:** Once the mod is extracted, copy the file 'LDA_EHawk01' and make a duplicate of it. Rename this duplicate to 'M36_EHawk01.tga' and then move all files to the override.
+**Installation instructions:** Once the mod is extracted, copy the file `LDA_EHawk01` and make a duplicate of it. Rename this duplicate to `M36_EHawk01.tga` and then move all files to the override.
 
 ---
 ### 3.89 Ebon Hawk Repairs
@@ -694,7 +693,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** WildKarrde
 - **Download:** [Mod](https://deadlystream.com/files/file/2068-yavin-station-hangar/)
 - **Method:** TSLPatcher & Loose-file with SITUATIONAL Patch (see Installation Instructions!)\
-**Installation instructions:** If you would like the forcefield for the hangar to be visible, re-run the installer after installing the main option and also install the visible forcefield option. If using HQ Cockpit Skyboxes, move the files from the resolution folder corresponding to the HQ Cockpit Skyboxes size you utilized to your override, then delete ebo_yab.tga, ebo_yaf.tga, ebo_yal.tga, ebo_yar.tga and ebo_yat.tga from your override. Finally, if you utilize Vurt's "K1 Hi-Res Ebon Hawk Retexture," download [this patch](https://mega.nz/file/QAhhFTzD#rxS91pehFgNP7xFh3DNnNFC1d_YelF43K4-q6mh8xfI) and move its contents to your override.
+**Installation instructions:** If you would like the forcefield for the hangar to be visible, re-run the installer after installing the main option and also install the visible forcefield option. If using HQ Cockpit Skyboxes, move the files from the resolution folder corresponding to the HQ Cockpit Skyboxes size you utilized to your override, then delete `ebo_yab.tga`, `ebo_yaf.tga`, `ebo_yal.tga`, `ebo_yar.tga` and `ebo_yat.tga` from your override. Finally, if you utilize Vurt's "K1 Hi-Res Ebon Hawk Retexture," download [this patch](https://mega.nz/file/QAhhFTzD#rxS91pehFgNP7xFh3DNnNFC1d_YelF43K4-q6mh8xfI) and move its contents to your override.
 
 ---
 ### 3.92 Ebon Hawk Cockpit Upgrade I
@@ -708,7 +707,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** Sith Holocron
 - **Download:** [Mod](https://deadlystream.com/files/file/2247-ebon-hawk-cockpit-upgrade-leh_scre02/)
 - **Method:** Loose-file\
-**Installation instructions:** Recommend the version without overlays, but it's personal preference.
+**Installation instructions:** Neocities recommends the version without overlays, but it's personal preference.
 
 ---
 ### 3.94 Taris Reskin & Patch
@@ -716,7 +715,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** Quanon, patch by JCarter426
 - **Download:** [Mod](http://www.nexusmods.com/kotor/mods/10/) [Patch](https://mega.nz/file/8MogRKIa#NKl_vTrTMQiAPtjNZ4chvsaw6aOd_4l-8lC47ODW1Z0)
 - **Method:** Loose-file\
-**Installation instructions:** Don't install the included modifications to the Dantooine Estates or Sith Base, you'll only be installing the contents of Part 1 and Part 2. You will additionally need to delete the following files from the Part 1 folder before moving the mod content to the override folder: LTS_Bsky01.tga, LTS_Bsky02.tga, and (sorted by name) LTS_sky0001.tga through LTS_SKY0005.tga
+**Installation instructions:** Don't install the included modifications to the Dantooine Estates or Sith Base, you'll only be installing the contents of Part 1 and Part 2. You will additionally need to delete the following files from the Part 1 folder before moving the mod content to the override folder: `LTS_Bsky01.tga`, `LTS_Bsky02.tga`, and (sorted by name) `LTS_sky0001.tga` through `LTS_SKY0005.tga`.
 
 ---
 ### 3.95 High Quality Starfields & Switch Patch
@@ -733,7 +732,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Download:** [Mod](https://deadlystream.com/files/file/723-high-quality-skyboxes-ii/) [Patch](https://deadlystream.com/files/file/2796-high-quality-skyboxes-model-fixes-v10/)
 - **Method:** Loose-file\
 **Download instructions:** Unless using one of the mods for which Kex has developed skyboxes (not recommended, as they're almost certainly not compatible with this build) simply download the 'HQSkyboxesII_K1.7z' file.\
-**Installation instructions:** Delete `CM_m02abB.tga`, and m36aa_01_lm0 through m36aa_01_lm2.tga before moving to the override, then apply the patch.
+**Installation instructions:** Delete `CM_m02abB.tga`, and `m36aa_01_lm0` through `m36aa_01_lm2.tga` before moving to the override, then apply the patch.
 
 ---
 ### 3.97 Ebon Hawk Transparent Cockpit Windows
@@ -850,7 +849,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** N-DReW25
 - **Download:** [Mod](https://deadlystream.com/files/file/1090-senni-vek-mod/)
 - **Method:** HoloPatcher\
-**Installation instructions:** For realism I personally recommend the "Senni Vek's Ambush" install, but if you'd like to remain as close to vanilla as possible, choose the Senni Vek Restoration instead.
+**Installation instructions:** Neocities recommends the "Senni Vek's Ambush" install, but if you'd like to remain as close to vanilla as possible, choose the Senni Vek Restoration instead.
 
 ---
 ### 3.114 Male Twi'lek Diversity
@@ -884,7 +883,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** Emperor Devon
 - **Download:** [Mod](https://deadlystream.com/files/file/2428-jedi-choice-dialogue-enhancement/)
 - **Method:** Loose-file\
-**Installation instructions:** Move "dan13_dorak.dlg" only.
+**Installation instructions:** Move `dan13_dorak.dlg` only.
 
 ---
 ### 3.119 Juhani Restoration
@@ -928,7 +927,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Author:** Dark Hope
 - **Download:** [Mod](https://deadlystream.com/files/file/2409-grenades-and-mines-hd/)
 - **Method:** Loose-file\
-**Installation instructions:** Delete "ii_trapkit_001.tga" through "ii_trapkit_004.tga" before installing.
+**Installation instructions:** Delete `ii_trapkit_001.tga` through `ii_trapkit_004.tga` before installing.
 
 ---
 ### 3.126 Turret Minigame Remover
@@ -1006,7 +1005,7 @@ You'll need to convert the `.mp3` files to `.wav`. Use any online converter.
 - **Author:** Leilukin
 - **Download:** [Mod](https://deadlystream.com/files/file/2214-pc-dialogue-with-daviks-slaves-change/)
 - **Method:** TSLPatcher\
-**Installation instructions:** I personally recommend option 2.
+**Installation instructions:** Neocities recommends option 2.
 
 ---
 ### 3.136 Taris Rapid Transit
@@ -1042,7 +1041,7 @@ You'll need to convert the `.mp3` files to `.wav`. Use any online converter.
 - **Author:** Sithspecter
 - **Download:** [Mod](http://deadlystream.com/files/file/861-high-quality-blasters/)
 - **Method:** TSLPatcher\
-**Installation instructions:** Extract the mod, navigate to the 'TSLPatchdata' folder, and delete the file 'keblastore.utm'. Run the installer—it will give you a single error, this is intended. After the install has completed, rename the files 'w_ionrfl_04.mdl' and 'w_ionrfl_04.mdx' to 'w_ionrfl_004.mdl' and 'w_ionrfl_004.mdx'. Delete the following files from your override directory: w_rptnblstr_004.mdl, w_rptnblstr_004.mdx, w_blstrpstl_006.mdl, w_blstrpstl_006.mdx and g1_w_rptnblstr01.uti
+**Installation instructions:** Extract the mod, navigate to the 'TSLPatchdata' folder, and delete the file `keblastore.utm`. Run the installer—it will give you a single error, this is intended. After the install has completed, rename the files `w_ionrfl_04.mdl` and `w_ionrfl_04.mdx` to `w_ionrfl_004.mdl` and `w_ionrfl_004.mdx`. Delete the following files from your override directory: `w_rptnblstr_004.mdl`, `w_rptnblstr_004.mdx`, `w_blstrpstl_006.mdl`, `w_blstrpstl_006.mdx` and `g1_w_rptnblstr01.uti`.
 
 ---
 ### 3.141 Crashed Republic Cruiser
@@ -1168,7 +1167,7 @@ You'll need to convert the `.mp3` files to `.wav`. Use any online converter.
 - **Author:** JCarter426, HD Ithorian patch by Sith Holocron
 - **Download:** [Mod](https://deadlystream.com/files/file/2309-jcs-czerka-business-attire-for-k1/)
 - **Method:** TSLPatcher\
-**Installation instructions:** If using Dark Hope's HD Ithorian texture, also download and apply [this patch](https://mega.nz/file/wUYRUTAD#tE7J08QTc0NSSbG-Xu3cSFsynLVtg7J59BruxOlDnKY), which Sith Holocron was kind enough to make at my request, after installing this mod.
+**Installation instructions:** If using Dark Hope's HD Ithorian texture, also download and apply [this patch](https://mega.nz/file/wUYRUTAD#tE7J08QTc0NSSbG-Xu3cSFsynLVtg7J59BruxOlDnKY), which Sith Holocron made at neocities' request, after installing this mod.
 
 ---
 ### 3.159 Sith Texture Restoration
@@ -1190,7 +1189,7 @@ You'll need to convert the `.mp3` files to `.wav`. Use any online converter.
 - **Author:** DarthParametric
 - **Download:** [Mod](https://deadlystream.com/files/file/1199-diversified-jedi-captives-on-the-star-forge/)
 - **Method:** TSLPatcher\
-**Download instructions:** I recommend the Base install option. If you wish to add these NPCs to Dantooine, you can also install the optional module; just make sure to add the compatibility patch if you're using 'Cloaked Jedi Robes' above.
+**Download instructions:** Neocities recommends the Base install option. If you wish to add these NPCs to Dantooine, you can also install the optional module; just make sure to add the compatibility patch if you're using 'Cloaked Jedi Robes' above.
 ---
 ### 3.162 Juhani Romance Enhancement
 
@@ -1205,16 +1204,14 @@ You'll need to convert the `.mp3` files to `.wav`. Use any online converter.
 - **Author:** danil-ch
 - **Download:** [Mod](https://deadlystream.com/files/file/1101-dodonna%27s-transmission/)
 - **Method:** TSLPatcher\
-**Installation instructions:** Recommend the Revisited option.
+**Installation instructions:** Neocities recommends the Revisited option.
 
 ---
-### 3.164 ~~Endgame Hologram Fix~~
+### 3.164 Endgame Hologram Fix
 
 - **Author:** DarthParametric
 - **Download:** [Mod](https://deadlystream.com/files/file/1342-movie-style-holograms-for-end-game-cutscenes/)
-- **Method:** TSLPatcher\
-**Installation instructions:** Crashes, probably related to problem this mod has on Mac/Linux
-
+- **Method:** TSLPatcher
 ---
 ### 3.165 Twisted Rancor Trio Fix
 
@@ -1261,7 +1258,7 @@ You'll need to convert the `.mp3` files to `.wav`. Use any online converter.
 - **Author:** JCarter426
 - **Download:** [Mod](https://deadlystream.com/files/file/1454-jcs-mandalorian-armor-for-k1/)
 - **Method:** Multi-Run TSLPatcher\
-**Installation instructions:** Install Option A. I recommend NOT re-running the patcher to install the extra textures, as upscaled textures installed in UCO are much higher-quality than these.
+**Installation instructions:** Install Option A. Neocities recommends NOT re-running the patcher to install the extra textures, as upscaled textures installed in UCO are much higher-quality than these.
 
 ---
 ### 3.172 Multifire & Autofire
@@ -1269,7 +1266,7 @@ You'll need to convert the `.mp3` files to `.wav`. Use any online converter.
 - **Author:** darthbdaman
 - **Download:** [Mod](https://www.nexusmods.com/kotor/mods/1711)
 - **Method:** HoloPatcher\
-**Installation instructions:** Run the patcher and select your desired install. I personally would recommend using at least one of the first three, as the mod is not worth it for just the feat changes in my opinion. My personal recommendation would be option 2 or 3 (especially if intending to use JC's Blaster Adjustment below), but I tested it with option 1 and did not find it terribly overpowered. Indeed, it made the game way harder at points as enemies were beaming me with multiple rifle attacks, so if you want an extra challenge option 1 is a valid choice.
+**Installation instructions:** Run the patcher and select your desired install. Neocities recommends using at least one of the first three, as the mod is not worth it for just the feat changes in my opinion. They recommend option 2 or 3 (especially if intending to use JC's Blaster Adjustment below), but option 1 has been tested and was not found to be overpowered. Indeed, it made the game way harder at points as enemies were beaming me with multiple rifle attacks, so if you want an extra challenge option 1 is a valid choice.
 
 ---
 ### 3.173 Blaster Adjustment
@@ -1277,7 +1274,7 @@ You'll need to convert the `.mp3` files to `.wav`. Use any online converter.
 - **Author:** JCarter426
 - **Download:** [Mod](https://deadlystream.com/files/file/2827-jcs-blaster-adjustment-for-k1/)
 - **Method:** TSLPatcher\
-**Installation instructions:** If you installed the main option of Multifire and Autofire, I recommend using the Blaster Pistol + Critical option of this mod, as applying its changes to repeaters and rifles would make them insanely overpowered with their auto-attacks. If using Options 2 or 3 of Multifire and Autofire, I would recommend the Blaster Pistol & Blaster Rifle + Critical version of this mod--don't worry, it won't make rifles way stronger; JC's changes to the damage will overwrite bdaman's, in effect just adding JC's alterations to the critical strike ranges. Finally, if not using bdaman's mod, I recommend the full install.
+**Installation instructions:** If you installed the main option of Multifire and Autofire, neocities recommends using the Blaster Pistol + Critical option of this mod, as applying its changes to repeaters and rifles would make them insanely overpowered with their auto-attacks. If using Options 2 or 3 of Multifire and Autofire, they recommend the Blaster Pistol & Blaster Rifle + Critical version of this mod--don't worry, it won't make rifles way stronger; JC's changes to the damage will overwrite bdaman's, in effect just adding JC's alterations to the critical strike ranges. Finally, if not using bdaman's mod, they recommend the full install.
 
 ---
 ### 3.174 HQ Gaffi Stick
@@ -1339,7 +1336,7 @@ You'll need to convert the `.mp3` files to `.wav`. Use any online converter.
 - **Author:** offthegridmorty
 - **Download:** [Mod](https://deadlystream.com/files/file/2759-alignment-affects-force-powers-k1/)
 - **Method:** TSLPatcher\
-**Installation instructions:** Ignore the Patch folder unless using K2 Force Powers for K1 (untested, but should function). I strongly recommend the combined install of "Alignment Affects Force Powers + Treat Injury Affects Force Healing."
+**Installation instructions:** Ignore the Patch folder unless using K2 Force Powers for K1 (untested, but should function). Neocities strongly recommends the combined install of "Alignment Affects Force Powers + Treat Injury Affects Force Healing."
 
 ---
 ### 3.183 ~~Galaxy Map Fix~~
@@ -1370,7 +1367,7 @@ If you aren't comfortable with downloading C3-FD, a list of all the files you wi
 - **Download:** [Mod](https://www.nexusmods.com/kotor/mods/1282?tab=files)
 - **Method:** Loose-file\
 **Download instructions:** Skip the compatch for Better Twi'lek Male Heads if you chose to use Leilukin's Male Twi'lek NPC Diversity.\
-**Installation instructions:** Scroll down to the "optional files" section of the mod page. In order, install the compatch for JC's Minor Fixes (delete N_CommM02 - N_CommM08 from the Aesthetics Improvements folder before moving to override, if using Dark Hope's male clothing upscale), the K1CP (delete "PLC_SSldCrps.tpc". Additionally delete N_CommM01 - 06, plus N_CommM08, if using Dark Hope's male clothing upscale, both before moving to override), and then all remaining content that matches content you chose to use from the builds (skipping Better Twi'lek Male Heads, if using Leilukin's male Twi'lek mod, as well as skipping the compatch for Republic Soldier's New Shade). I also recommend against using the patch for JC's Mandalorian Armor, as there are better options (in my opinion) in Character Textures & Model Fixes below. If using Thigh-High Boots for Twi'lek, move both the files within the NPC Replacement folder but exclude the files in the Optional folder therein.
+**Installation instructions:** Scroll down to the "optional files" section of the mod page. In order, install the compatch for JC's Minor Fixes (delete `N_CommM02` - `N_CommM08` from the Aesthetics Improvements folder before moving to override, if using Dark Hope's male clothing upscale), the K1CP (delete `PLC_SSldCrps.tpc`. Additionally delete `N_CommM01` - `06`, plus `N_CommM08`, if using Dark Hope's male clothing upscale, both before moving to override), and then all remaining content that matches content you chose to use from the builds (skipping Better Twi'lek Male Heads, if using Leilukin's male Twi'lek mod, as well as skipping the compatch for Republic Soldier's New Shade). Neocities recommends against using the patch for JC's Mandalorian Armor, as there are better options in Character Textures & Model Fixes below. If using Thigh-High Boots for Twi'lek, move both the files within the NPC Replacement folder but exclude the files in the Optional folder therein.
 
 ---
 ### 3.186 Republic Soldier Fix
@@ -1378,7 +1375,7 @@ If you aren't comfortable with downloading C3-FD, a list of all the files you wi
 - **Author:** JCarter426
 - **Download:** [Mod](https://deadlystream.com/files/file/1180-jcs-republic-soldier-fix-for-k1/)
 - **Method:** Loose-file\
-**Installation instructions:** Move the files from the mod's Override folder to your game's override folder. For compatibility, you will need to only install the player clothing texture replacement for Soldier-class characters: move all files beginning "PFBBL" and "PMBBL" from the mod's Player Clothing folder to your override.
+**Installation instructions:** Move the files from the mod's Override folder to your game's override folder. For compatibility, you will need to only install the player clothing texture replacement for Soldier-class characters: move all files beginning `PFBBL` and `PMBBL` from the mod's Player Clothing folder to your override.
 
 ---
 ### 3.187 Republic Soldier's New Shade
@@ -1395,7 +1392,7 @@ If you aren't comfortable with downloading C3-FD, a list of all the files you wi
 - **Download:** [Mod](https://deadlystream.com/files/file/2659-4x-upscale-character-textures-model-fixes/)
 - **Method:** Loose-file\
 **Download instructions:** 2x .tpc\
-**Installation instructions:** If you are on a system which can run .bat files, I strongly recommend using the automated system to deal with compatibility for this mod. To do so, first extract redrob's mod from its archive, then go to [this page](https://github.com/KOTOR-Community-Portal/mod-builds/blob/main/scripts/cleaner.bat) and click on the button with the arrow pointing down at the top of the code list (the one which says "download raw file"). Place cleaner.bat in the folder from redrob's mod called "Copy contents to KotOR's Override folder", then go to [here](https://github.com/KOTOR-Community-Portal/mod-builds/blob/main/scripts/cleanlist_k1.txt) and repeat the same step, placing cleanlist_k1.txt in the same location. You can now run cleanlist.bat: follow the instructions onscreen, selecting whether you did or didn't use any of the given mods (note that the first thing it will ask you is whether you've installed "Mandatory Deletions"; rather than a mod, this is a required step to delete files that need to be removed regardless of what mods you're using, so just approve it). The batch file will automatically delete the incompatible files based on which mods you select that you've used in your install. Once you reach the end of the list, you can exit the .bat window, delete cleaner.bat and cleanlist_k1.txt, and then move the remaining files in the folder to your override. If you cannot run .bat files or feel uncomfortable running this file, you will need to manually delete the files yourself, following the instructions [here](https://github.com/KOTOR-Community-Portal/mod-builds/blob/main/content/k1/redrob_deletions.md).
+**Installation instructions:** If you are on a system which can run .bat files, it is recommended to use the automated system to deal with compatibility for this mod. To do so, first extract redrob's mod from its archive, then go to [this page](https://github.com/KOTOR-Community-Portal/mod-builds/blob/main/scripts/cleaner.bat) and click on the button with the arrow pointing down at the top of the code list (the one which says "download raw file"). Place cleaner.bat in the folder from redrob's mod called "Copy contents to KotOR's Override folder", then go to [here](https://github.com/KOTOR-Community-Portal/mod-builds/blob/main/scripts/cleanlist_k1.txt) and repeat the same step, placing cleanlist_k1.txt in the same location. You can now run cleanlist.bat: follow the instructions onscreen, selecting whether you did or didn't use any of the given mods (note that the first thing it will ask you is whether you've installed "Mandatory Deletions"; rather than a mod, this is a required step to delete files that need to be removed regardless of what mods you're using, so just approve it). The batch file will automatically delete the incompatible files based on which mods you select that you've used in your install. Once you reach the end of the list, you can exit the .bat window, delete cleaner.bat and cleanlist_k1.txt, and then move the remaining files in the folder to your override. If you cannot run .bat files or feel uncomfortable running this file, you will need to manually delete the files yourself, following the instructions [here](https://github.com/KOTOR-Community-Portal/mod-builds/blob/main/content/k1/redrob_deletions.md).
 
 ---
 ### 3.189 ~~4GB Patcher~~
@@ -1439,7 +1436,7 @@ If you aren't comfortable with downloading C3-FD, a list of all the files you wi
 - **Author:** ajdrenter
 - **Download:** [Mod](https://deadlystream.com/files/file/1815-pretty-good-icons-for-kotor/)
 - **Method:** Loose-file\
-**Installation instructions:** I recommend using the tpc file option. For THIS MOD ONLY, do not overwrite when prompted!
+**Installation instructions:** Neocities recommends using the tpc file option. **Do not overwrite when prompted**
 
 ---
 ### 3.195 Robe Icons for JC's Cloaked Robes
@@ -1477,7 +1474,7 @@ If you aren't comfortable with downloading C3-FD, a list of all the files you wi
 - **Author:** Pops Maellard
 - **Download:** [Mod](https://deadlystream.com/files/file/2380-k1-cutscenes-rescaled/)
 - **Method:** Loose-file\
-**Installation instructions:** The Switch version has 720p upscaled versions of the cutscenes already. I tried adding the 1080p versions, but the audio becomes choppy. Just skip these
+**Installation instructions:** The Switch version has 720p upscaled versions of the cutscenes already (except for Yavin cutscenes, these Aspyr mother fuckers are the laziest 0 attention to detail morons on the planet). I tried adding the 1080p versions, but the audio becomes choppy. Just skip these
 
 ---
 ### 3.200 ~~Remastered Cutscenes~~
@@ -1485,7 +1482,7 @@ If you aren't comfortable with downloading C3-FD, a list of all the files you wi
 - **Author:** naelavok
 - **Download:** [Mod](https://www.nexusmods.com/kotor/mods/1306)
 - **Method:** Loose-file\
-**Installation instructions:** The Switch version has 720p upscaled versions of the cutscenes already. I tried adding the 1080p versions, but the audio becomes choppy. Just skip these
+**Installation instructions:** The Switch version has 720p upscaled versions of the cutscenes already (except for Yavin cutscenes, these Aspyr mother fuckers are the laziest 0 attention to detail morons on the planet). I tried adding the 1080p versions, but the audio becomes choppy. Just skip these
 
 ---
 ### 3.201 IPS Patches
@@ -1516,6 +1513,7 @@ Don't forget to move IPS patches to `atmosphere/exefs_patches/`!
 
 ### 4.2 Final Thoughts
 
+**Something is causing an inconsistent crash in the lower city apartments 2 on Taris. I'm not sure how to fix it, so for now just save frequently when you are going through that module.**
 Be aware that adding these mods increases load times by a bit. It's not unbearable, but it is noticeable.
 
 I'm pretty happy with this build. I'll continue to update it as I make more IPS patches. I'll also try to keep it up to date with neocites.
@@ -1530,23 +1528,27 @@ When you have too many high quality textures, the Switch runs out of the VRAM po
 
 Below is a list of models where I crashed, so I picked a few textures in that module to downscale. These are all downscaled automatically by my modding tool, so the lists below are mostly just for my reference. If you run out of VRAM in a module, let me know so I can add it to the list.
 
-##### 5.1.1.1 Lower city apartments
+##### 5.1.1.1 Leaving Taris Apartment
+
+Consistent crash. Downscaling: jc_ithoriancz01, lsi_wall01-14
+
+##### 5.1.1.2 Lower city apartments
 
 Consistent crash. Downscaling: LTS_lotrim01, 02, 04, 09, 10, LTS_loflr05
 
-##### 5.1.1.2 Anchorhead
+##### 5.1.1.3 Anchorhead
 
 Inconsistent crashes. Downscaling: LTA_FLalpha, LTA_flr01a, LTA_flr01, LTA_sail02, LTA_sand01, LTA_wall00, LTA_wll01, LTA_wll01_00a
 
-##### 5.1.1.3 Matale Grounds -> Return to Ebon Hawk
+##### 5.1.1.4 Matale Grounds -> Return to Ebon Hawk
 
 Inconsistent crash. Downscaling: LDA_bark04, LDA_flr01
 
-##### 5.1.1.4 Exiting Ebon Hawk on Yavin
+##### 5.1.1.5 Exiting Ebon Hawk on Yavin
 
 Inconsistent crash. Downscaling: LYV_wall03, 04, 05, 08, 09
 
-##### 5.1.1.5 Temple Exterior on Unknown World
+##### 5.1.1.6 Temple Exterior on Unknown World
 
 Inconsistent crash. Downscaling: LUN_grss02, LUN_wll01, 02
 
