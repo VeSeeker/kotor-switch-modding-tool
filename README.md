@@ -21,14 +21,13 @@ Use my modding guides!\
 - Optionally convert necessary files to `.tpc` format
 - Optionally downscale 4K textures
 - Once modding is done, restructure the game folder to what the Nintendo Switch version of the game expects
-- Call out potential issues along with instructions on how to fix them
 - Easy backups and restores during the modding process, to better see where things went wrong
 
 ## Usage instructions
 
 ### Prerequisites
 
-- A computer to install mods with — mods cannot be installed directly on the Nintendo Switch).
+- A computer to install mods with (mods cannot be installed directly on the Nintendo Switch).
   - This tool uses Python, and requires the following libraries:
     - numpy
     - Pillow
