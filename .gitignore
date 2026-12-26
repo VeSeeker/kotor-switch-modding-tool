@@ -4,6 +4,7 @@ K1romfs/
 K2romfs/
 backups/
 __pycache__/
+.directory
 
 *.zip
 

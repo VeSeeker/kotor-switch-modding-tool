@@ -118,7 +118,6 @@ Success! Restored Kotor 1 mod folder
 
 - Leviathan Prison Break
     - `lips/lev_m40aa_loc.mod`
-
 #### Kotor 2
 
 - Darth Sion and Male Exile Mod 1.2.3
