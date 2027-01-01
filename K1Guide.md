@@ -802,21 +802,19 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Download:** [Mod](http://deadlystream.com/files/file/916-loadscreens-in-color/)
 - **Method:** Loose-file
 ---
-### 3.107 ~~Reflective Lightsaber Blades~~
+### 3.107 Reflective Lightsaber Blades
 
 - **Author:** Crazy34
 - **Download:** [Mod](https://deadlystream.com/files/file/1846-new_lightsaber_blade_model_k1/)
 - **Method:** TSLPatcher\
-**Installation instructions:** ~~The mod builds are only tested with the standard install option; other options are untested for compatibility and function. Use at your own risk!~~ Avoid unless you can figure out this bug: [5.7 Reflective Lightsaber Problem](#57-reflective-lightsaber-problem)
+**Installation instructions:** The mod builds are only tested with the standard install option; other options are untested for compatibility and function. Use at your own risk!
 
 ---
-### 3.108 ~~Darth Malak's Lightsaber~~
+### 3.108 Darth Malak's Lightsaber
 
 - **Author:** Marius Fett
 - **Download:** [Mod](https://deadlystream.com/files/file/2506-darth-malaks-lightsaber-k1/)
-- **Method:** HoloPatcher\
-**Installation instructions:** Avoid unless you can figure out this bug: [5.7 Reflective Lightsaber Problem](#57-reflective-lightsaber-problem)
-
+- **Method:** HoloPatcher
 ---
 ### 3.109 Blaster Visual Effects
 
@@ -971,7 +969,7 @@ Delete or fix `LUN_rocky2.tga`, `LUN_sand02.tpc` before moving to override. See 
 - **Method:** HoloPatcher\
 **Installation instructions:** **THIS MOD IS NOT PART OF NEOCITIES AND MAY CAUSE PROBLEMS** If you are just following this guide for a stable Switch build, skip this mod for the time being.
 
-I'm testing installing the it here. It's kind of random, but FTD said to install it after [3.128 ~~Leviathan Prison Break~~](#3128-leviathan-prison-break), but that mod doesn't work on the Switch. If I get it to work at some point then I don't have to move this one
+I'm testing installing the it here. It's kind of random, but FTD said to install it after [3.128 ~~Leviathan Prison Break~~](#3128-leviathan-prison-break), but that mod doesn't work on the Switch. If I get it to work at some point then I won't have to move this one
 
 So going off of what FTD says, I'm installing the main mod, and then installing these compatches in this order: K1CP Comp Patch, JC's K2 Robes Comp Patch, Animated Neon Cantina Signs
 
@@ -1403,18 +1401,20 @@ If you aren't comfortable with downloading C3-FD, a list of all the files you wi
 **Installation instructions:** There is no `.exe` to patch lol
 
 ---
-### 3.190 Turret Cockpit Widescreen
+### 3.190 ~~Turret Cockpit Widescreen~~
 
 - **Author:** MadDerp
 - **Download:** [Mod](https://www.nexusmods.com/kotor/mods/1211)
-- **Method:** Loose-file
+- **Method:** Loose-file\
+**Installation instructions:** The Switch version fixes a lot of widescreen things
+
 ---
 ### 3.191 ~~HR Menus~~
 
 - **Author:** ndix UR
 - **Download:** [Mod](https://deadlystream.com/files/file/1159-kotor-high-resolution-menus/?tab=comments)
 - **Method:** .bat Patcher with Loose-File Components\
-**Installation instructions:** The Switch version Fixes a lot of widescreen things
+**Installation instructions:** The Switch version fixes a lot of widescreen things
 
 ---
 ### 3.192 ~~HD UI Menu Pack~~
@@ -1458,7 +1458,7 @@ If you aren't comfortable with downloading C3-FD, a list of all the files you wi
 - **Author:** Doiinko
 - **Download:** [Mod](https://deadlystream.com/files/file/1792-kotor-widescreen-fade-fix/)
 - **Method:** Loose-file\
-**Installation instructions:** The Switch version Fixes a lot of widescreen things
+**Installation instructions:** The Switch version fixes a lot of widescreen things
 
 ---
 ### 3.198 ~~Main Menu Widescreen Fix~~
@@ -1466,7 +1466,7 @@ If you aren't comfortable with downloading C3-FD, a list of all the files you wi
 - **Author:** DarthParametric
 - **Download:** [Mod](https://deadlystream.com/files/file/1173-k1-main-menu-widescreen-fix/)
 - **Method:** Loose-file\
-**Installation instructions:** The Switch version Fixes a lot of widescreen things
+**Installation instructions:** The Switch version fixes a lot of widescreen things
 
 ---
 ### 3.199 ~~Cutscenes Rescaled~~
@@ -1490,7 +1490,7 @@ If you aren't comfortable with downloading C3-FD, a list of all the files you wi
 - **Author:** VeSeeker
 - **Download:** [Mod](https://github.com/VeSeeker/switch-kpm-ips-patches)
 - **Method:** Loose-file\
-**Installation instructions:** These are executable patches for the Switch, based on the [KPM](https://github.com/LaneDibello/Kotor-Patch-Manager) patches. You are free to pick and choose which patches you want to use. At a minimum, I strongly suggest using `AnimatedTextureFix`. I haven't finished porting many patches to the Switch as of yet, I will update this guide when I have ported all of them. To install a patch, you will move the patch **folder** to `atmosphere/exefs_patches/<patchName>/<BID>.ips` on your Switch. Do not put the patches themselves into override, or anywhere in `K1romfs`, they will not do anything. For patches that need extra files, run the HoloPatchers and target K1romfs.
+**Installation instructions:** These are executable patches for the Switch, based on the [KPM](https://github.com/LaneDibello/Kotor-Patch-Manager) patches. You are free to pick and choose which patches you want to use. At a minimum, I strongly suggest using `AnimatedTextureFix`. To install a patch, you will move the patch **folder** to `atmosphere/exefs_patches/<patchName>/<BID>.ips` on your Switch. Do not put the patches themselves into override, or anywhere in `K1romfs`, they will not do anything. For patches that need extra files, run the HoloPatchers and target K1romfs.
 
 ---
 ## 4 Finalizing
@@ -1513,7 +1513,7 @@ Don't forget to move IPS patches to `atmosphere/exefs_patches/`!
 
 ### 4.2 Final Thoughts
 
-**Something is causing an inconsistent crash in the lower city apartments 2 on Taris. I'm not sure how to fix it, so for now just save frequently when you are going through that module.**
+**Something is causing an inconsistent crash in the lower city on Taris. I'm not sure how to fix it, so for now just save frequently when you are in that module.**
 Be aware that adding these mods increases load times by a bit. It's not unbearable, but it is noticeable.
 
 I'm pretty happy with this build. I'll continue to update it as I make more IPS patches. I'll also try to keep it up to date with neocites.
@@ -1580,7 +1580,7 @@ The first is simply that the modded animated textures come as .tga files without
 
 #### 5.5.2 Mipmap 0 Animation
 
-The second problem was very annoying to figure out. Basically, the highest quality mipmap level is not animated on the Switch. So if a texture's mipmap was set to 0, then it was always static, and if it was set to 1, it was animated until you got close enough to it, and then it would be come static. [Here](https://youtu.be/CmlEmN5rivw) is a video showing this.
+The second problem was very annoying to figure out. Basically, the highest quality mipmap level is not animated on the Switch. So if a texture's mipmap was set to 0, then it was always static, and if it was set to 1, it was animated until you got close enough to it, and then it would become static. [Here](https://youtu.be/CmlEmN5rivw) is a video showing this.
 
 Thankfully, the AnimatedTextureFix in [3.201 IPS Patches](#3201-ips-patches) fixes this, so animated textures work exactly the same as the do on PC.
 
@@ -1592,11 +1592,11 @@ Some of the mods provide updated icons for items in the game. If those images ar
 
 ### 5.7 Reflective Lightsaber Problem
 
-This is specific to [3.107 ~~Reflective Lightsaber Blades~~](#3107-reflective-lightsaber-blades) and [3.108 ~~Darth Malak's Lightsaber~~](#3108-darth-malaks-lightsaber). For some reason, some, but not all of the lightsabers have these weird flat lines coming off of the sides of them.
+[3.107 Reflective Lightsaber Blades](#3107-reflective-lightsaber-blades) and [3.108 Darth Malak's Lightsaber](#3108-darth-malaks-lightsaber) caused lightsabers to have these weird flat lines coming off of the sides of them.
 
 ![Reflective screenshot](Screenshots/K1_Reflective.png)
 
-Again it's not all lightsabers so I really don't know what's going on, somebody smarter than me is needed to fix this cause I don't understand how this mod works well enough to fix it.
+This turned out to just be a problem with some of the textures not being square, so it was just a [5.6 Garbled Icons & Textures](#56-garbled-icons--textures) problem, which is now fixed by ksmt. (Thanks to Vriff for helping me troubleshoot).
 
 ### 5.8 Camera Placement Bug
 

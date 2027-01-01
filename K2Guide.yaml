@@ -63,7 +63,7 @@ sections:
           - {label: Mod, url: "https://deadlystream.com/files/file/2734-fog-fix-more-3c-fd-patcher/"}
         method: [Executable]
         install: |
-          We fix the Aspyr patch through {{ref:ips-patches}}
+          We fix the Aspyr patch with {{ref:ips-patches}}
 
       - id: water-restoration
         type: mod
@@ -143,7 +143,7 @@ sections:
           - {label: Mod, url: "http://deadlystream.com/files/file/828-tsl-prestige-class-saving-throw-fixes/"}
         method: ["Loose-file"]
         install: |
-          I advise users to only install the Jedi Master/Sith Lord fixes.
+          Neocities advises users to only install the Jedi Master/Sith Lord fixes.
 
       - id: classic-class-attack
         type: mod
@@ -465,7 +465,7 @@ sections:
           - {label: Mod, url: "https://deadlystream.com/files/file/2198-dahnis-unique-look/"}
         method: ["HoloPatcher"]
         install: |
-          The use of the upscaled textures or not is your preference, though I recommend them.
+          The use of the upscaled textures or not is your preference, though neocities recommends them.
 
       - id: darth-malaks-armor
         type: mod
@@ -714,7 +714,7 @@ sections:
           - {label: Mod, url: "https://deadlystream.com/files/file/1317-jcs-lightsaber-visual-effects-for-k2/"}
         method: ["Loose-file"]
         install: |
-          Recommend using the default without optional textures, because J's mod below uses the defaults as its base for its reflections.
+          Neocites recommends using the default without optional textures, because J's mod below uses the defaults as its base for its reflections.
 
       - id: lightsaber-hilt-variety
         type: mod
@@ -1624,7 +1624,7 @@ sections:
           - id: mipmap
             title: Mipmap 0 Animation
             body: |
-              The second problem was very annoying to figure out. Basically, the highest quality mipmap level is not animated on the Switch. So if a texture's mipmap was set to 0, then it was always static, and if it was set to 1, it was animated until you got close enough to it, and then it would be come static. [Here](https://youtu.be/CmlEmN5rivw) is a video showing this.
+              The second problem was very annoying to figure out. Basically, the highest quality mipmap level is not animated on the Switch. So if a texture's mipmap was set to 0, then it was always static, and if it was set to 1, it was animated until you got close enough to it, and then it would become static. [Here](https://youtu.be/CmlEmN5rivw) is a video showing this.
 
               Thankfully, the AnimatedTextureFix in {{ref:ips-patches}} fixes this, so animated textures work exactly the same as the do on PC.
 

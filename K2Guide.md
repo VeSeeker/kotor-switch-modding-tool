@@ -53,7 +53,7 @@ Simply change 'LookupGameFolder' from 1 to 0 in the patcher `.ini`. It is normal
 - **Author:** J
 - **Download:** [Mod](https://deadlystream.com/files/file/2734-fog-fix-more-3c-fd-patcher/)
 - **Method:** Executable\
-**Installation instructions:** We fix the Aspyr patch through [3.157 IPS Patches](#3157-ips-patches)
+**Installation instructions:** We fix the Aspyr patch with [3.157 IPS Patches](#3157-ips-patches)
 
 ---
 ### 3.3 Water Restoration
@@ -114,7 +114,7 @@ Simply change 'LookupGameFolder' from 1 to 0 in the patcher `.ini`. It is normal
 - **Author:** Rovan
 - **Download:** [Mod](http://deadlystream.com/files/file/828-tsl-prestige-class-saving-throw-fixes/)
 - **Method:** Loose-file\
-**Installation instructions:** I advise users to only install the Jedi Master/Sith Lord fixes.
+**Installation instructions:** Neocities advises users to only install the Jedi Master/Sith Lord fixes.
 
 ---
 ### 3.11 Classic Class Attack
@@ -361,7 +361,7 @@ Delete or fix DAN_leaf02, 03. See [5.2 Texture Outlines](#52-texture-outlines)
 - **Author:** Leilukin
 - **Download:** [Mod](https://deadlystream.com/files/file/2198-dahnis-unique-look/)
 - **Method:** HoloPatcher\
-**Installation instructions:** The use of the upscaled textures or not is your preference, though I recommend them.
+**Installation instructions:** The use of the upscaled textures or not is your preference, though neocities recommends them.
 
 ---
 ### 3.44 Darth Malak's Armor
@@ -550,7 +550,7 @@ Install the main mod, then move the files in the Switch Patch into override.
 - **Author:** JCarter426
 - **Download:** [Mod](https://deadlystream.com/files/file/1317-jcs-lightsaber-visual-effects-for-k2/)
 - **Method:** Loose-file\
-**Installation instructions:** Recommend using the default without optional textures, because J's mod below uses the defaults as its base for its reflections.
+**Installation instructions:** Neocites recommends using the default without optional textures, because J's mod below uses the defaults as its base for its reflections.
 
 ---
 ### 3.71 Lightsaber Hilt Variety
@@ -1258,7 +1258,7 @@ The first is simply that the modded animated textures come as .tga files without
 
 #### 5.5.2 Mipmap 0 Animation
 
-The second problem was very annoying to figure out. Basically, the highest quality mipmap level is not animated on the Switch. So if a texture's mipmap was set to 0, then it was always static, and if it was set to 1, it was animated until you got close enough to it, and then it would be come static. [Here](https://youtu.be/CmlEmN5rivw) is a video showing this.
+The second problem was very annoying to figure out. Basically, the highest quality mipmap level is not animated on the Switch. So if a texture's mipmap was set to 0, then it was always static, and if it was set to 1, it was animated until you got close enough to it, and then it would become static. [Here](https://youtu.be/CmlEmN5rivw) is a video showing this.
 
 Thankfully, the AnimatedTextureFix in [3.157 IPS Patches](#3157-ips-patches) fixes this, so animated textures work exactly the same as the do on PC.
 

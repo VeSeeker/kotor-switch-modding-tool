@@ -31,6 +31,19 @@ hiResBeamEffects = {
 computer = {
     "lbl_compover.tga": "6aed2664531e60268d1481db5c469a07d51142a8ff311493fbdcb3a96115c177"
 }
+reflectiveSabers = {
+    "w_lsabblyelo01.tga",
+    "w_lsabblturq01.tga",
+    "w_lsabblsilv01.tga",
+    "w_lsabblred01.tga",
+    "w_lsabblpurp01.tga",
+    "w_lsabblgren01.tga",
+    "w_lsabblgold01.tga",
+    "w_lsabblemty01.tga",
+    "w_lsabbldgrn01.tga",
+    "w_lsabblbrnz01.tga",
+    "w_lsabblblue01.tga"
+}
 tslBadIcons = {
     "iw_hldoblst_001.tga": "1f87454d86e1a2840ddfc9f57a7ddfeaf3d716e8c78e174036ccbb48d1ff101a",
     "iw_hldoblst_002.tga": "d4a17bfaffba4c023964fa17bee3adfbf50d979b3e45f6d162fbc4bad5ad6549",
@@ -288,6 +301,7 @@ def Finalize(gameNum):
     oneNineTwo = []
     resBeams = []
     comp = []
+    reflect = []
     jcBlast = []
     tslBad = []
     cycles = dict()
@@ -320,6 +334,8 @@ def Finalize(gameNum):
         elif i in computer:
             if file_sha256(os.path.join(overrideDir, i)) == computer[i]:
                 comp.append(i)
+        elif i in reflectiveSabers:
+            reflect.append(i)
         elif root in cycleTextures:
             if extension.lower() == ".txi":
                 cycles[root].append("txi")
@@ -335,7 +351,7 @@ def Finalize(gameNum):
                 tslBad.append(i)
 
     cnt = 0
-    tot = len(oneNineTwo) + len(resBeams) + len(comp) + len(jcBlast) + len(tslBad)
+    tot = len(oneNineTwo) + len(resBeams) + len(comp) + len(jcBlast) + len(tslBad) + len(reflect)
     for i in oneNineTwo:
         pth = os.path.join(overrideDir, i)
         save(resize(pth, 256, 256, True), pth)
@@ -357,6 +373,12 @@ def Finalize(gameNum):
     for i in jcBlast:
         pth = os.path.join(overrideDir, i)
         save(extent_center(pth, 256, 256), pth)
+        cnt += 1
+        print(f"\rFixed {cnt}/{tot}", end='', flush=True)
+
+    for i in reflect:
+        pth = os.path.join(overrideDir, i)
+        save(extent_center(pth, 1024, 1024), pth)
         cnt += 1
         print(f"\rFixed {cnt}/{tot}", end='', flush=True)
 

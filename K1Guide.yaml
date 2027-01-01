@@ -1064,23 +1064,21 @@ sections:
 
       - id: reflective-lightsaber-blades
         type: mod
-        title: ~~Reflective Lightsaber Blades~~
+        title: Reflective Lightsaber Blades
         author: Crazy34
         downloads:
           - {label: Mod, url: "https://deadlystream.com/files/file/1846-new_lightsaber_blade_model_k1/"}
         method: ["TSLPatcher"]
         install: |
-          ~~The mod builds are only tested with the standard install option; other options are untested for compatibility and function. Use at your own risk!~~ Avoid unless you can figure out this bug: {{ref:reflective-lightsaber-problem}}
+          The mod builds are only tested with the standard install option; other options are untested for compatibility and function. Use at your own risk!
 
       - id: darth-malaks-lightsaber
         type: mod
-        title: ~~Darth Malak's Lightsaber~~
+        title: Darth Malak's Lightsaber
         author: Marius Fett
         downloads:
           - {label: Mod, url: "https://deadlystream.com/files/file/2506-darth-malaks-lightsaber-k1/"}
         method: ["HoloPatcher"]
-        install: |
-          Avoid unless you can figure out this bug: {{ref:reflective-lightsaber-problem}}
 
       - id: blaster-visual-effects
         type: mod
@@ -1282,7 +1280,7 @@ sections:
         install: |
           **THIS MOD IS NOT PART OF NEOCITIES AND MAY CAUSE PROBLEMS** If you are just following this guide for a stable Switch build, skip this mod for the time being.
 
-          I'm testing installing the it here. It's kind of random, but FTD said to install it after {{ref:leviathan-prison-break}}, but that mod doesn't work on the Switch. If I get it to work at some point then I don't have to move this one
+          I'm testing installing the it here. It's kind of random, but FTD said to install it after {{ref:leviathan-prison-break}}, but that mod doesn't work on the Switch. If I get it to work at some point then I won't have to move this one
 
           So going off of what FTD says, I'm installing the main mod, and then installing these compatches in this order: K1CP Comp Patch, JC's K2 Robes Comp Patch, Animated Neon Cantina Signs
 
@@ -1838,11 +1836,13 @@ sections:
 
       - id: turret-cockpit-widescreen
         type: mod
-        title: Turret Cockpit Widescreen
+        title: ~~Turret Cockpit Widescreen~~
         author: MadDerp
         downloads:
           - {label: Mod, url: "https://www.nexusmods.com/kotor/mods/1211"}
         method: ["Loose-file"]
+        install: |
+          The Switch version fixes a lot of widescreen things
 
       - id: hr-menus
         type: mod
@@ -1852,7 +1852,7 @@ sections:
           - {label: Mod, url: "https://deadlystream.com/files/file/1159-kotor-high-resolution-menus/?tab=comments"}
         method: [".bat Patcher with Loose-File Components"]
         install: |
-          The Switch version Fixes a lot of widescreen things
+          The Switch version fixes a lot of widescreen things
 
       - id: hd-ui-menu-pack
         type: mod
@@ -1908,7 +1908,7 @@ sections:
           - {label: Mod, url: "https://deadlystream.com/files/file/1792-kotor-widescreen-fade-fix/"}
         method: ["Loose-file"]
         install: |
-          The Switch version Fixes a lot of widescreen things
+          The Switch version fixes a lot of widescreen things
 
       - id: main-menu-widescreen-fix
         type: mod
@@ -1918,7 +1918,7 @@ sections:
           - {label: Mod, url: "https://deadlystream.com/files/file/1173-k1-main-menu-widescreen-fix/"}
         method: ["Loose-file"]
         install: |
-          The Switch version Fixes a lot of widescreen things
+          The Switch version fixes a lot of widescreen things
 
       - id: cutscenes-rescaled
         type: mod
@@ -1948,7 +1948,7 @@ sections:
           - {label: Mod, url: "https://github.com/VeSeeker/switch-kpm-ips-patches"}
         method: ["Loose-file"]
         install: |
-          These are executable patches for the Switch, based on the [KPM](https://github.com/LaneDibello/Kotor-Patch-Manager) patches. You are free to pick and choose which patches you want to use. At a minimum, I strongly suggest using `AnimatedTextureFix`. I haven't finished porting many patches to the Switch as of yet, I will update this guide when I have ported all of them. To install a patch, you will move the patch **folder** to `atmosphere/exefs_patches/<patchName>/<BID>.ips` on your Switch. Do not put the patches themselves into override, or anywhere in `K1romfs`, they will not do anything. For patches that need extra files, run the HoloPatchers and target K1romfs.
+          These are executable patches for the Switch, based on the [KPM](https://github.com/LaneDibello/Kotor-Patch-Manager) patches. You are free to pick and choose which patches you want to use. At a minimum, I strongly suggest using `AnimatedTextureFix`. To install a patch, you will move the patch **folder** to `atmosphere/exefs_patches/<patchName>/<BID>.ips` on your Switch. Do not put the patches themselves into override, or anywhere in `K1romfs`, they will not do anything. For patches that need extra files, run the HoloPatchers and target K1romfs.
 
   - id: finalizing
     title: Finalizing
@@ -1973,7 +1973,7 @@ sections:
       - id: final-thoughts
         title: Final Thoughts
         body: |
-          **Something is causing an inconsistent crash in the lower city apartments 2 on Taris. I'm not sure how to fix it, so for now just save frequently when you are going through that module.**
+          **Something is causing an inconsistent crash in the lower city on Taris. I'm not sure how to fix it, so for now just save frequently when you are in that module.**
           Be aware that adding these mods increases load times by a bit. It's not unbearable, but it is noticeable.
 
           I'm pretty happy with this build. I'll continue to update it as I make more IPS patches. I'll also try to keep it up to date with neocites.
@@ -2049,7 +2049,7 @@ sections:
           - id: mipmap
             title: Mipmap 0 Animation
             body: |
-              The second problem was very annoying to figure out. Basically, the highest quality mipmap level is not animated on the Switch. So if a texture's mipmap was set to 0, then it was always static, and if it was set to 1, it was animated until you got close enough to it, and then it would be come static. [Here](https://youtu.be/CmlEmN5rivw) is a video showing this.
+              The second problem was very annoying to figure out. Basically, the highest quality mipmap level is not animated on the Switch. So if a texture's mipmap was set to 0, then it was always static, and if it was set to 1, it was animated until you got close enough to it, and then it would become static. [Here](https://youtu.be/CmlEmN5rivw) is a video showing this.
 
               Thankfully, the AnimatedTextureFix in {{ref:ips-patches}} fixes this, so animated textures work exactly the same as the do on PC.
       - id: garbled-icons-textures
@@ -2062,11 +2062,12 @@ sections:
       - id: reflective-lightsaber-problem
         title: Reflective Lightsaber Problem
         body: |
-          This is specific to {{ref:reflective-lightsaber-blades}} and {{ref:darth-malaks-lightsaber}}. For some reason, some, but not all of the lightsabers have these weird flat lines coming off of the sides of them.
+          {{ref:reflective-lightsaber-blades}} and {{ref:darth-malaks-lightsaber}} caused lightsabers to have these weird flat lines coming off of the sides of them.
 
           ![Reflective screenshot](Screenshots/K1_Reflective.png)
 
-          Again it's not all lightsabers so I really don't know what's going on, somebody smarter than me is needed to fix this cause I don't understand how this mod works well enough to fix it.
+          This turned out to just be a problem with some of the textures not being square, so it was just a {{ref:garbled-icons-textures}} problem, which is now fixed by ksmt. (Thanks to Vriff for helping me troubleshoot).
+
       - id: camera-placement-bug
         title: Camera Placement Bug
         body: |
